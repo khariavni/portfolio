@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Avni Khari — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Particles -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">AK</div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mob-link">Home</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">AVNI</div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">✦ Open to Opportunities</div>
+      <h1 class="hero-name reveal-up">
+        <span class="line">Avni</span>
+        <span class="line italic">Khari</span>
+      </h1>
+      <p class="hero-role reveal-up">
+        <span class="typed" id="typed"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-sub reveal-up">B.Tech Student @ Manav Rachna University<br/>Building beautiful digital experiences, one line of code at a time.</p>
+      <div class="hero-cta reveal-up">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Let's Connect</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="blob-ring ring1"></div>
+      <div class="blob-ring ring2"></div>
+      <div class="blob-ring ring3"></div>
+      <div class="avatar-wrap">
+        <div class="avatar-initials">AK</div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="section-label">About Me</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="about-card glass">
+          <div class="about-card-accent"></div>
+          <p class="about-quote">"I design and build with heart — where logic meets beauty."</p>
+          <div class="about-divider"></div>
+          <p class="about-bio">Hi, I'm <strong>Avni Khari</strong> — a passionate B.Tech Computer Science student at Manav Rachna University with a love for building intuitive, impactful web applications. I thrive at the intersection of design and development, crafting experiences that are both functional and visually compelling.</p>
+          <p class="about-bio">When I'm not coding, you'll find me sketching UI ideas, exploring design trends, or binging the latest in tech.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num" data-target="10">0</span><span class="stat-label">Projects</span></div>
+            <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-label">Technologies</span></div>
+            <div class="stat"><span class="stat-num" data-target="2">0</span><span class="stat-label">Years Coding</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <h2 class="section-title">Crafting <span class="accent">experiences</span><br/>that matter</h2>
+        <p class="section-sub">I'm currently pursuing my B.Tech in Computer Science & Engineering, building a strong foundation in full-stack development, data structures, and UI/UX design.</p>
+        <div class="education-card glass">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-info">
+            <h4>B.Tech — Computer Science & Engineering</h4>
+            <p>Manav Rachna University • 2022 – 2026</p>
+          </div>
+        </div>
+        <div class="about-tags">
+          <span class="tag">Problem Solver</span>
+          <span class="tag">Creative Thinker</span>
+          <span class="tag">Team Player</span>
+          <span class="tag">Fast Learner</span>
+          <span class="tag">Detail-Oriented</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="section-label">Skills</div>
+    <h2 class="section-title center">My <span class="accent">Tech Stack</span></h2>
+    <p class="section-sub center">Tools & technologies I work with</p>
+
+    <div class="skills-grid">
+
+      <div class="skill-category glass">
+        <div class="skill-cat-header">
+          <i class="fas fa-code"></i>
+          <h3>Frontend</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item"><span>HTML5</span><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+          <div class="skill-item"><span>CSS3 / SCSS</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+          <div class="skill-item"><span>JavaScript (ES6+)</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+          <div class="skill-item"><span>React.js</span><div class="skill-bar"><div class="skill-fill" data-width="72"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category glass">
+        <div class="skill-cat-header">
+          <i class="fas fa-server"></i>
+          <h3>Backend</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item"><span>Node.js</span><div class="skill-bar"><div class="skill-fill" data-width="68"></div></div></div>
+          <div class="skill-item"><span>Python</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+          <div class="skill-item"><span>Java</span><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+          <div class="skill-item"><span>REST APIs</span><div class="skill-bar"><div class="skill-fill" data-width="65"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category glass">
+        <div class="skill-cat-header">
+          <i class="fas fa-database"></i>
+          <h3>Data & Tools</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item"><span>MySQL</span><div class="skill-bar"><div class="skill-fill" data-width="74"></div></div></div>
+          <div class="skill-item"><span>MongoDB</span><div class="skill-bar"><div class="skill-fill" data-width="60"></div></div></div>
+          <div class="skill-item"><span>Git & GitHub</span><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+          <div class="skill-item"><span>Figma / UI Design</span><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Floating Icons -->
+    <div class="tech-icons">
+      <div class="tech-icon" style="--d:0s;--x:-60px;--y:-40px"><i class="fab fa-html5"></i></div>
+      <div class="tech-icon" style="--d:0.3s;--x:80px;--y:-60px"><i class="fab fa-css3-alt"></i></div>
+      <div class="tech-icon" style="--d:0.6s;--x:-90px;--y:50px"><i class="fab fa-js-square"></i></div>
+      <div class="tech-icon" style="--d:0.9s;--x:70px;--y:60px"><i class="fab fa-react"></i></div>
+      <div class="tech-icon" style="--d:1.2s;--x:-30px;--y:90px"><i class="fab fa-python"></i></div>
+      <div class="tech-icon" style="--d:1.5s;--x:120px;--y:20px"><i class="fab fa-git-alt"></i></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section" id="projects">
+    <div class="section-label">Projects</div>
+    <h2 class="section-title center">Featured <span class="accent">Work</span></h2>
+    <p class="section-sub center">A selection of projects I've built with passion</p>
+
+    <div class="projects-grid">
+
+      <div class="project-card glass" data-index="01">
+        <div class="project-top">
+          <div class="project-num">01</div>
+          <div class="project-links">
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-img-wrap">
+          <div class="project-img pi1"></div>
+          <div class="project-overlay">
+            <span>View Project →</span>
+          </div>
+        </div>
+        <h3 class="project-title">ShopEase — E-Commerce Platform</h3>
+        <p class="project-desc">A full-stack e-commerce web app with user authentication, product catalog, cart functionality, and payment integration. Built with React, Node.js, and MongoDB.</p>
+        <div class="project-tags">
+          <span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe API</span>
+        </div>
+      </div>
+
+      <div class="project-card glass featured" data-index="02">
+        <div class="project-badge">⭐ Featured</div>
+        <div class="project-top">
+          <div class="project-num">02</div>
+          <div class="project-links">
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-img-wrap">
+          <div class="project-img pi2"></div>
+          <div class="project-overlay">
+            <span>View Project →</span>
+          </div>
+        </div>
+        <h3 class="project-title">MindBloom — Mental Health Tracker</h3>
+        <p class="project-desc">A wellness web application that helps users track their daily mood, journal their thoughts, and visualize emotional patterns through interactive charts using Chart.js.</p>
+        <div class="project-tags">
+          <span>HTML/CSS</span><span>JavaScript</span><span>Chart.js</span><span>Firebase</span>
+        </div>
+      </div>
+
+      <div class="project-card glass" data-index="03">
+        <div class="project-top">
+          <div class="project-num">03</div>
+          <div class="project-links">
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-img-wrap">
+          <div class="project-img pi3"></div>
+          <div class="project-overlay">
+            <span>View Project →</span>
+          </div>
+        </div>
+        <h3 class="project-title">CampusConnect — College Social Hub</h3>
+        <p class="project-desc">A social platform designed for Manav Rachna students to share notes, collaborate on projects, post events, and connect with peers. Features real-time chat and file sharing.</p>
+        <div class="project-tags">
+          <span>React</span><span>Socket.io</span><span>MySQL</span><span>Express</span>
+        </div>
+      </div>
+
+      <div class="project-card glass" data-index="04">
+        <div class="project-top">
+          <div class="project-num">04</div>
+          <div class="project-links">
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-img-wrap">
+          <div class="project-img pi4"></div>
+          <div class="project-overlay">
+            <span>View Project →</span>
+          </div>
+        </div>
+        <h3 class="project-title">TaskFlow — AI-Powered To-Do App</h3>
+        <p class="project-desc">A smart productivity app that uses AI to auto-prioritize tasks, suggest time blocks, and send smart reminders. Includes drag-and-drop kanban board and progress analytics.</p>
+        <div class="project-tags">
+          <span>Python</span><span>Flask</span><span>OpenAI API</span><span>React</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="section-label">Contact</div>
+    <h2 class="section-title center">Let's <span class="accent">Create</span> Together</h2>
+    <p class="section-sub center">I'm actively looking for internship and full-time opportunities. Reach out — I'd love to connect!</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item glass">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="contact-detail">
+            <span class="contact-label">Phone</span>
+            <a href="tel:+919911220746" class="contact-value">+91 99112 20746</a>
+          </div>
+        </div>
+        <div class="contact-item glass">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-detail">
+            <span class="contact-label">Email</span>
+            <a href="mailto:khariavni.11@gmail.com" class="contact-value">khariavni.11@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item glass">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="contact-detail">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Faridabad, Haryana, India</span>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form glass" id="contactForm">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Jane Doe" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="jane@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Job Opportunity / Collaboration" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Hi Avni, I'd love to connect about..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-width" id="submitBtn">
+          <span>Send Message</span>
+          <i class="fas fa-paper-plane"></i>
+        </button>
+        <div class="form-success" id="formSuccess">✦ Message sent! I'll get back to you soon.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">AK</div>
+      <p class="footer-copy">Designed & Developed with 💗 by <strong>Avni Khari</strong> &copy; 2025</p>
+      <p class="footer-sub">Manav Rachna University — B.Tech CSE</p>
+    </div>
+    <div class="footer-glow"></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
